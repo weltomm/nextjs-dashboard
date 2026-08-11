@@ -1,0 +1,18 @@
+.chart_bar {
+  position: relative;
+
+  &:hover {
+    .chart_bar-revenue_value {
+      opacity: 1;
+    }
+  }
+}
+
+.chart_bar-revenue_value {
+  position: absolute;
+  opacity: 0;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: all 100ms ease-in-out;
+}
